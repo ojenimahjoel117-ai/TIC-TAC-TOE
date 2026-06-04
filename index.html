@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <div class="header-top">
+                <h1 class="title">Tic-Tac-Toe</h1>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+            <p class="subtitle">Master the Classic Game</p>
+        </header>
+
+        <!-- Main Game Container -->
+        <main class="game-container">
+            <!-- Mode Selection Section -->
+            <section class="mode-selection" id="modeSelection">
+                <h2>Select Game Mode</h2>
+                <div class="mode-buttons">
+                    <button class="mode-btn" id="twoPlayerBtn">
+                        <span class="mode-icon">👥</span>
+                        <span class="mode-label">Two Player</span>
+                    </button>
+                    <button class="mode-btn" id="easyAIBtn">
+                        <span class="mode-icon">🤖</span>
+                        <span class="mode-label">Easy AI</span>
+                    </button>
+                    <button class="mode-btn" id="mediumAIBtn">
+                        <span class="mode-icon">🧠</span>
+                        <span class="mode-label">Medium AI</span>
+                    </button>
+                    <button class="mode-btn" id="hardAIBtn">
+                        <span class="mode-icon">⚡</span>
+                        <span class="mode-label">Hard AI</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Game Section -->
+            <section class="game-section" id="gameSection" style="display: none;">
+                <!-- Status Display -->
+                <div class="game-info">
+                    <div class="status-info">
+                        <h2 class="game-status" id="gameStatus">Player X's Turn</h2>
+                        <p class="game-mode" id="gameModeDisplay"></p>
+                    </div>
+                </div>
+
+                <!-- Game Board -->
+                <div class="board" id="gameBoard">
+                    <button class="cell" data-index="0"></button>
+                    <button class="cell" data-index="1"></button>
+                    <button class="cell" data-index="2"></button>
+                    <button class="cell" data-index="3"></button>
+                    <button class="cell" data-index="4"></button>
+                    <button class="cell" data-index="5"></button>
+                    <button class="cell" data-index="6"></button>
+                    <button class="cell" data-index="7"></button>
+                    <button class="cell" data-index="8"></button>
+                </div>
+
+                <!-- Game Over Message -->
+                <div class="game-over-message" id="gameOverMessage" style="display: none;">
+                    <h2 id="gameOverTitle">Game Over!</h2>
+                    <p id="gameOverText"></p>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="button-group">
+                    <button class="action-btn play-again" id="playAgainBtn">Play Again</button>
+                    <button class="action-btn reset" id="resetBtn">Back to Menu</button>
+                </div>
+            </section>
+
+            <!-- Scoreboard -->
+            <aside class="scoreboard">
+                <h3>Scores</h3>
+                <div class="score-item">
+                    <span class="score-label">Player X Wins:</span>
+                    <span class="score-value" id="scoreX">0</span>
+                </div>
+                <div class="score-item">
+                    <span class="score-label">Player O Wins:</span>
+                    <span class="score-value" id="scoreO">0</span>
+                </div>
+                <div class="score-item">
+                    <span class="score-label">Draws:</span>
+                    <span class="score-value" id="scoreDraw">0</span>
+                </div>
+                <button class="clear-scores-btn" id="clearScoresBtn">Clear Scores</button>
+            </aside>
+        </main>
+
+        <!-- Controls -->
+        <footer class="footer">
+            <button class="sound-toggle" id="soundToggle" aria-label="Toggle sound">
+                <span class="sound-icon">🔊</span>
+            </button>
+            <p class="footer-text">Built with HTML5, CSS3 & Vanilla JavaScript</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
